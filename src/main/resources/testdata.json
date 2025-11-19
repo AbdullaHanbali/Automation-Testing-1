@@ -1,0 +1,10 @@
+{
+  "login": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidLogin": {
+    "username": "standard_user",
+    "password": "swrong_passworddshdyy"
+  }
+}
